@@ -1,13 +1,6 @@
 ---
 - hosts: localhost
   vars:
-    hashi_apps:
-      - name: terraform
-        # renovate: datasource=github-releases depName=hashicorp/terraform extractVersion=^v(?<version>.*)$
-        ver: 1.5.7
-      - name: vault
-        # renovate: datasource=github-releases depName=hashicorp/vault extractVersion=^v(?<version>.*)$
-        ver: 1.16.0
     # renovate: datasource=github-releases depName=Azure/azure-cli extractVersion=^azure-cli-(?<version>.*)$
     azurecli_ver: 2.58.0
     # https://github.com/astral-sh/uv/releases
@@ -22,7 +15,8 @@
     - role: andrewrothstein.git
     - role: andrewrothstein.jq
     - role: andrewrothstein.yq
-    - role: andrewrothstein.hashi
+    - role: bradfordwagner.terraform
+    - role: bradfordwagner.vault
   tasks:
     # The ansible base image (>= 6.7.0) is a uv-managed venv with no pip and no uv
     # (uv is deleted after build), so ansible's pip module cannot work. Fetch uv
