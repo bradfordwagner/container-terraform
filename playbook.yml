@@ -8,7 +8,7 @@
     uv_ver: 0.14.0
     azurecli_python: "3.13"
     # renovate: datasource=github-releases depName=mikefarah/yq extractVersion=^v(?<version>.*)$
-    yq_version: 4.43.1
+    yq_version: 4.55.1
   roles:
     - role: andrewrothstein.git
     - role: bradfordwagner.qq
