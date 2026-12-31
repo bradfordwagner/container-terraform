@@ -5,7 +5,7 @@
   version: 1.1.7
 - src: andrewrothstein.git
   version: v3.2.10
-- src: andrewrothstein.jq
-  version: v2.0.0
+- src: bradfordwagner.qq
+  version: 0.1.5
 - src: andrewrothstein.yq
   version: v2.2.7
