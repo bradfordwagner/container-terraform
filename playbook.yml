@@ -2,7 +2,7 @@
 - hosts: localhost
   vars:
     # renovate: datasource=github-releases depName=Azure/azure-cli extractVersion=^azure-cli-(?<version>.*)$
-    azurecli_ver: 2.58.0
+    azurecli_ver: 2.94.1
     # https://github.com/astral-sh/uv/releases
     # renovate: datasource=github-releases depName=astral-sh/uv
     uv_ver: 0.14.0
