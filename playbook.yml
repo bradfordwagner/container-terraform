@@ -7,13 +7,11 @@
     # renovate: datasource=github-releases depName=astral-sh/uv
     uv_ver: 0.14.0
     azurecli_python: "3.13"
-    # renovate: datasource=github-releases depName=jqlang/jq extractVersion=^jq-(?<version>.*)$
-    jq_ver: 1.7.1
     # renovate: datasource=github-releases depName=mikefarah/yq extractVersion=^v(?<version>.*)$
     yq_version: 4.43.1
   roles:
     - role: andrewrothstein.git
-    - role: andrewrothstein.jq
+    - role: bradfordwagner.qq
     - role: andrewrothstein.yq
     - role: bradfordwagner.terraform
     - role: bradfordwagner.vault
@@ -44,3 +42,8 @@
     - name: smoketest azurecli is on path
       command: az version
       changed_when: false
+    - name: smoketest qq is on path and runs
+      shell: echo '{"hello":"world"}' | qq -r .hello
+      register: qq_smoketest
+      changed_when: false
+      failed_when: qq_smoketest.rc != 0 or qq_smoketest.stdout != 'world'
