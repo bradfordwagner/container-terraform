@@ -1,6 +1,8 @@
 ---
-- role: andrewrothstein.hashi
-  version: v1.0.14
+- role: bradfordwagner.terraform
+  version: 1.0.13
+- role: bradfordwagner.vault
+  version: 1.1.7
 - role: andrewrothstein.git
   version: v3.2.10
 - role: andrewrothstein.jq
